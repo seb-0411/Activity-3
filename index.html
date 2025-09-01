@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Activity 3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="card">
+      <select id="options">
+        <option value="GET">GET</option>
+        <option value="POST">POST</option>
+        <option value="PUT">PUT</option>
+        <option value="PATCH">PATCH</option>
+        <option value="DELETE">DELETE</option>
+      </select>
+      
+      <div class="form">
+        <input type="text" id="url" placeholder="Enter URL">
+      </div>
+
+      <div class="details-form">
+        <label for="details"></label><br>
+        <textarea id="details" placeholder="Enter Details"></textarea>
+      </div>
+
+      <div class="actions">
+        <button id="sendBtn">Enter</button>
+      </div>
+    </section>
+    <div class="response-box">
+      <pre id="responseOutput"></pre>
+    </div>
+
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
